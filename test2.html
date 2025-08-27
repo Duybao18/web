@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - Quán Cà Phê</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+        }
+        .hero-section {
+            background-image: url('https://placehold.co/1920x1080/4F4138/E0D7D0?text=Quán+Cà+Phê');
+            background-size: cover;
+            background-position: center;
+        }
+        .product-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-stone-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://placehold.co/40x40/4F4138/E0D7D0?text=C" alt="Logo Quán Cà Phê" class="rounded-full">
+                <span class="text-2xl font-bold text-stone-700">Coffeehouse</span>
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-stone-600 hover:text-stone-900 transition-colors duration-200 font-medium">Trang chủ</a>
+                <a href="#menu" class="text-stone-600 hover:text-stone-900 transition-colors duration-200 font-medium">Thực đơn</a>
+                <a href="#about" class="text-stone-600 hover:text-stone-900 transition-colors duration-200 font-medium">Về chúng tôi</a>
+                <a href="#contact" class="text-stone-600 hover:text-stone-900 transition-colors duration-200 font-medium">Liên hệ</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-stone-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white text-center py-24 md:py-48">
+        <div class="bg-black bg-opacity-40 rounded-xl max-w-2xl mx-auto p-8 md:p-12">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 drop-shadow-lg">Hương Vị Tinh Tế Cho Ngày Mới</h1>
+            <p class="text-lg md:text-xl font-light mb-8 drop-shadow-md">Tận hưởng những khoảnh khắc tuyệt vời cùng những ly cà phê đặc biệt được pha chế thủ công.</p>
+            <a href="#menu" class="bg-stone-600 text-white font-bold py-3 px-8 rounded-full hover:bg-stone-700 transition-colors duration-200 shadow-lg">Khám Phá Thực Đơn</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-stone-800 mb-12">Thực Đơn Nổi Bật</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Sản phẩm 1 -->
+                <div class="product-card bg-stone-50 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/D0B9A5/3B2D26?text=Espresso" alt="Espresso" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-stone-800">Espresso</h3>
+                        <p class="text-stone-600 mb-4">Món cà phê nguyên bản, đậm đà và mạnh mẽ.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">45.000 VNĐ</span>
+                            <button class="bg-green-600 text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-green-700 transition-colors duration-200">Thêm vào giỏ</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sản phẩm 2 -->
+                <div class="product-card bg-stone-50 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/B2A18C/3B2D26?text=Latte" alt="Latte" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-stone-800">Latte</h3>
+                        <p class="text-stone-600 mb-4">Sự kết hợp hoàn hảo giữa espresso và sữa tươi nóng.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">55.000 VNĐ</span>
+                            <button class="bg-green-600 text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-green-700 transition-colors duration-200">Thêm vào giỏ</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sản phẩm 3 -->
+                <div class="product-card bg-stone-50 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/948574/3B2D26?text=Cappuccino" alt="Cappuccino" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-stone-800">Cappuccino</h3>
+                        <p class="text-stone-600 mb-4">Lớp bọt sữa dày và mềm mịn, tạo cảm giác bồng bềnh.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-bold text-green-700">55.000 VNĐ</span>
+                            <button class="bg-green-600 text-white py-2 px-4 rounded-full text-sm font-semibold hover:bg-green-700 transition-colors duration-200">Thêm vào giỏ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-stone-200">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+            <div class="md:w-1/2">
+                <img src="https://placehold.co/600x400/7A685B/E0D7D0?text=Về+Chúng+Tôi" alt="Về chúng tôi" class="rounded-lg shadow-lg w-full">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold text-stone-800 mb-4">Câu Chuyện Của Chúng Tôi</h2>
+                <p class="text-stone-600 leading-relaxed">Tại Coffeehouse, chúng tôi tin rằng mỗi hạt cà phê đều mang một câu chuyện riêng. Chúng tôi tự hào lựa chọn những hạt cà phê chất lượng nhất từ các trang trại địa phương, rang xay và pha chế bằng cả niềm đam mê để mang đến cho bạn những ly cà phê hoàn hảo nhất.</p>
+                <p class="text-stone-600 leading-relaxed mt-4">Hãy đến và trải nghiệm không gian ấm cúng, thư giãn cùng hương thơm quyến rũ của cà phê, và để chúng tôi phục vụ bạn một cách tận tâm nhất.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-stone-800 mb-8">Liên Hệ</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-stone-700">Địa chỉ</h3>
+                    <p class="text-stone-600">Số 123, Đường Cà Phê, Quận 1, Thành phố Hồ Chí Minh</p>
+                    <p class="text-stone-600 mt-2">Giờ mở cửa: 7:00 AM - 10:00 PM</p>
+                    <h3 class="text-2xl font-semibold mt-8 mb-4 text-stone-700">Thông tin liên hệ</h3>
+                    <p class="text-stone-600">Điện thoại: +84 987 654 321</p>
+                    <p class="text-stone-600">Email: info@coffeehouse.vn</p>
+                </div>
+                <div>
+                    <!-- Map Placeholder -->
+                    <div class="bg-gray-200 rounded-lg h-64 md:h-full flex items-center justify-center">
+                        <p class="text-gray-500">Bản đồ sẽ được hiển thị ở đây</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-sm">&copy; 2024 Coffeehouse. Tất cả quyền được bảo lưu.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-stone-400">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.25 12.186c0-5.5-4.5-9.98-9.98-9.98-5.48 0-9.97 4.48-9.97 9.98 0 4.9 3.58 9.04 8.28 9.87v-7h-2.5v-2.87h2.5v-2.18c0-2.51 1.49-3.96 3.82-3.96 1.09 0 2.22.2 2.22.2v2.44h-1.25c-1.24 0-1.63.77-1.63 1.56v1.87h2.77l-.44 2.87h-2.33v7c4.7-0.83 8.28-4.97 8.28-9.87z"/></svg>
+                </a>
+                <a href="#" class="hover:text-stone-400">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 6.002a8.775 8.775 0 0 1-2.6.726 4.382 4.382 0 0 0 1.93-2.536 8.784 8.784 0 0 1-2.868 1.096c-.958-1.02-2.316-1.656-3.83-1.656-2.903 0-5.257 2.378-5.257 5.308 0 .416.046.82.13 1.212-4.368-.22-8.23-2.33-10.82-5.525-.452.778-.71 1.684-.71 2.656 0 1.838.932 3.456 2.35 4.408a5.216 5.216 0 0 1-2.376-.656v.068c0 2.583 1.83 4.74 4.256 5.22-.442.12-.91.182-1.393.182-.34 0-.672-.036-.996-.098.675 2.126 2.636 3.673 4.965 3.714-1.815 1.43-4.11 2.29-6.61 2.29-.43 0-.85-.026-1.264-.078a12.43 12.43 0 0 0 6.64 1.944c7.962 0 12.316-6.61 12.316-12.316 0-.188-.004-.374-.014-.56z"/></svg>
+                </a>
+                <a href="#" class="hover:text-stone-400">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.523 4.477 10 10 10 5.523 0 10-4.477 10-10C22 6.477 17.523 2 12 2zm-3.5 15.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm7 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM12 4.5c-3.05 0-5.5 2.45-5.5 5.5 0 2.138 1.5 4.02 3.5 4.75V15h4v-1.25c2-0.73 3.5-2.612 3.5-4.75 0-3.05-2.45-5.5-5.5-5.5z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
